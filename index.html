@@ -99,6 +99,14 @@ body:not(.offer-live) .lesson-first .lesson-result{display:none}
 .checkout-reassurance{margin:0;color:#ffe3b3;text-align:center;font-size:.78rem}
 .mid-conversion-action .button{font-size:clamp(.91rem,3.6vw,1rem)}
 @media(max-width:360px){.mobile-price .offer-number{font-size:1.57rem}.mobile-buybar .button{padding-inline:7px;font-size:.81rem}.offer-panel .mid-conversion{padding-inline:.65rem}}
+
+/* Instagram oficial da Dgustar, sem script de terceiros. */
+.dgustar-footer-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;margin-bottom:8px}
+.dgustar-social{display:inline-flex;min-height:44px;align-items:center;gap:.5rem;text-decoration:none;white-space:nowrap;color:#781d35;background:#f8ebe2;border:1px solid #e9d3c3;border-radius:999px;padding:6px 12px;font-weight:750}
+.dgustar-social:hover{background:#f1dfd4;text-decoration:underline;text-underline-offset:.2em}
+.dgustar-social:focus-visible{outline-offset:3px}
+.dgustar-social svg{width:17px;height:17px;flex:none}
+@media(max-width:520px){.dgustar-footer-head{align-items:flex-start;flex-direction:column}}
 </style>
 </head>
 <body>
@@ -230,7 +238,7 @@ body:not(.offer-live) .lesson-first .lesson-result{display:none}
 <details><summary>É um produto físico?</summary><p>Não. Tu recebe cinco e‑books de receitas, um guia de vendas digital e uma planilha Excel editável. Não inclui alimentos nem utensílios.</p></details><details><summary>Como recebo os materiais?</summary><p>O acesso é digital e as instruções chegam por e-mail após a aprovação do pagamento.</p></details><details><summary>O cardápio digital faz parte dos sete materiais?</summary><p>Não. O cardápio digital e as aulas entram como bônus do pacote.</p></details><details><summary>Como funciona a garantia?</summary><p>Tu pode pedir o reembolso integral pela Kiwify em até 7 dias da compra.</p></details></section>
 <section data-bloco="14" class="offer wrap" id="fechamento"><div class="offer-panel"><h2>Bora tirar teu Natal do papel?</h2><p class="offer-includes">Cinco e‑books, guia de vendas e planilha Excel. Cardápio digital e aulas de bônus.</p><p class="price-note price-spot" hidden data-holiday-offer><strong class="offer-number"><span class="offer-currency">R$</span>&#160;<b class="offer-amount">37</b></strong><span class="offer-price-caption">à vista</span></p><a hidden data-holiday-offer data-checkout-button="final" class="button offer-cta" href="https://pay.kiwify.com.br/XiLXOlK?split=1">Quero meu pacote</a><p class="final-time" data-holiday-offer hidden role="timer" aria-live="off">A oferta termina em <strong id="final-countdown"></strong></p><p class="micro">Pix ou cartão · Acesso digital · 7 dias de garantia</p><p class="offer-ended" data-holiday-ended hidden>A oferta de Natal de R$ 37 encerrou.</p></div></section>
 </main>
-<footer><div class="wrap"><p><strong>Dgustar</strong> · Natal que Vende</p><p>Os materiais ensinam a organizar a venda. O resultado depende dos custos, preços e pedidos de cada pessoa.</p></div></footer>
+<footer><div class="wrap"><div class="dgustar-footer-head"><p><strong>Dgustar</strong> · Natal que Vende</p><a class="dgustar-social" href="https://www.instagram.com/dgustar_vg/" aria-label="Instagram da Dgustar: @dgustar_vg" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.45" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg><span>Instagram</span></a></div><p>Os materiais ensinam a organizar a venda. O resultado depende dos custos, preços e pedidos de cada pessoa.</p></div></footer>
 <aside class="mobile-buybar" data-holiday-offer hidden aria-label="Oferta do pacote Dgustar"><div class="mobile-price"><strong class="offer-number"><span class="offer-currency">R$</span>&#160;<b class="offer-amount">37</b></strong><small>Garantia de 7 dias</small></div><a data-checkout-button="sticky" class="button" href="https://pay.kiwify.com.br/XiLXOlK?split=1">Quero meu pacote</a></aside>
 <script>
 (function enhanceLanding(doc,win,nowFn){
