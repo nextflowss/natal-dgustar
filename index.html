@@ -31,10 +31,40 @@ fbq('track','PageView');
 @media(prefers-reduced-motion:no-preference){.showcase img{animation:welcome .55s ease-out both}@keyframes welcome{from{opacity:.6;transform:scale(.98) translateY(5px)}to{opacity:1;transform:none}}html{scroll-behavior:smooth}}
 @media(min-width:581px){.poster{min-height:757px}.steps{min-height:548px}.step-list li{padding-block:25px}.questions{gap:7px}.contents .details-proof{margin-bottom:5px;padding-block:4px}.deal .amount-card{min-height:370px}.deal{padding-bottom:42px}.urgency{min-height:349px;padding-top:46px}.urgency .clock{margin-block:24px}.guarantee{min-height:204px;padding-top:45px}.faq{min-height:462px;padding-bottom:46px}.last{min-height:303px}.footer{min-height:54px;padding:11px 22px 10px}.footer a{padding:5px}.footer br{display:none}.footer strong::after{content:' · ';margin-inline:.25em}}
 .showcase{position:relative;isolation:isolate;background:transparent}.showcase .preview-leaf{position:absolute;display:block;height:auto;max-width:none;object-fit:contain;border:1px solid #f9ebd5;box-shadow:0 4px 10px #04271946}.showcase .preview-cover{width:33.66%;left:5.15%;top:18%;transform:rotate(-10deg);transform-origin:50% 35%;z-index:1}.showcase .preview-main{width:33.1%;left:34.2%;top:3.75%;z-index:3}.showcase .preview-choco{width:32.6%;left:65.1%;top:18%;transform:rotate(10deg);transform-origin:50% 35%;z-index:2}@media(prefers-reduced-motion:no-preference){.showcase .preview-leaf{animation:none}.showcase{animation:welcome .55s ease-out both}}
+
+/* Visual de encadernação e ritmo vertical */
+.poster{padding-block:clamp(28px,7vw,55px) clamp(43px,8vw,70px)}
+.poster .serif,.last .serif{margin-bottom:clamp(16px,4vw,25px)}
+main>.pad,.last{padding-block:clamp(51px,9vw,76px)}
+.contents{padding-block:clamp(52px,9vw,78px) clamp(38px,7vw,56px)}
+.contents .title{margin-block:16px 18px}.contents .tags{margin-bottom:clamp(23px,5vw,36px)}
+.media+.media{margin-top:clamp(17px,4vw,27px)}.media-b,.media-c{aspect-ratio:auto;min-height:clamp(222px,51vw,320px);padding-block:clamp(18px,4vw,26px)}
+main .contents .details-proof{margin-top:12px;padding-block:9px}.content-foot{padding-block:20px 12px}
+.steps .intro,.friction .intro,.urgency .intro{margin-block:12px 23px}
+.step-list,.questions{gap:12px}.step-list li{min-height:104px;padding-block:18px}
+.deal .label{margin-bottom:18px}.seals,.amount-card{margin-bottom:22px}.amount-card{padding-block:24px}
+.showcase{aspect-ratio:560/352;margin-bottom:clamp(20px,4vw,30px);animation:none}
+.showcase .preview-leaf{height:auto;transform:rotate(var(--tilt,0deg));border:none;box-shadow:none;background:none}
+.showcase .preview-cover{width:33%;left:5%;top:13%;--tilt:-10deg}
+.showcase .preview-main{width:34%;left:34%;top:6%;--tilt:0deg}
+.showcase .preview-choco{width:30%;left:65%;top:17%;--tilt:10deg}
+.bound-book{display:block;position:relative;isolation:isolate;background:#fff7e6;border-radius:1px 5px 5px 1px;box-shadow:2px 2px #decdb0,4px 4px #bba990,0 11px 22px #061b1855}
+.bound-book::after{content:"";position:absolute;z-index:1;inset:4% auto 4% -4.2%;width:11%;pointer-events:none;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2218%22%20height%3D%2213%22%20viewBox%3D%220%200%2018%2013%22%3E%3Crect%20x%3D%228%22%20y%3D%224%22%20width%3D%226%22%20height%3D%225%22%20rx%3D%221.5%22%20fill%3D%22%2338271b%22%2F%3E%3Cpath%20d%3D%22M12%205.8H5.2a1.9%201.9%200%201%200%200%203.8h5.6%22%20fill%3D%22none%22%20stroke%3D%22%2338291e%22%20stroke-width%3D%222.8%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M11.8%205.4H5.3a1.55%201.55%200%200%200%200%203.1h5.2%22%20fill%3D%22none%22%20stroke%3D%22%23d7c3a2%22%20stroke-width%3D%221.05%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E") repeat-y center top;background-size:100% auto}
+.showcase .bound-book>img,.media-a .bound-book>img,.media-b .bound-book>img{width:100%;height:auto;max-height:none;object-fit:contain;border-radius:inherit}
+.media-a{background:linear-gradient(143deg,#15513b,#0a3024);aspect-ratio:560/455;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,3vw,20px);padding:32px 5.5%}
+.media-a .bound-book,.media-b .bound-book{transform:rotate(var(--tilt));width:100%;max-width:240px}
+.media-a .bound-book:first-child{--tilt:-4deg}.media-a .bound-book:last-child{--tilt:4deg}.media-b .bound-book{--tilt:-3deg;max-width:190px}.media-b .bound-book img{box-shadow:none}
+@media(prefers-reduced-motion:no-preference){
+ @keyframes open-bound{from{transform:translateY(14px) rotate(calc(var(--tilt,0deg) * .26)) scale(.96)}to{transform:translateY(0) rotate(var(--tilt,0deg)) scale(1)}}
+ .showcase .preview-leaf,.media.bound-enter .bound-book{animation:open-bound .76s cubic-bezier(.22,.63,.29,1) both}
+ .showcase .preview-main{animation-delay:.08s}.showcase .preview-choco,.media.bound-enter .bound-book:nth-child(2){animation-delay:.15s}
+}
+@media(max-width:360px){.media-a{padding-block:24px}.media-b,.media-c{padding-inline:5%}}
+
 </style></head><body>
 <div class="top" data-open hidden>🎄 Mais <strong id="top-days"></strong> pra garantir a oferta da Dgustar</div>
 <header class="poster" id="inicio"><div class="box"><p class="serif eyebrow">Especial de Natal da Dgustar</p><h1><span id="hero-title">Natal que Vende</span><span>Compre 1, leve 7</span></h1><p class="strap" id="hero-promise">Receitas pra montar teu cardápio<br>e abrir encomendas</p><p class="serif" id="hero-lead">Escolhe o que vai vender, calcula quanto cobrar<br>e organiza teus primeiros pedidos.</p>
-<a class="showcase" href="#conteudo" aria-label="Ver o que vem no e-book"><img class="preview-leaf preview-cover" src="./dg-previa-capa.webp" width="477" height="680" alt="Capa do e-book 15 Receitas Especial de Natal" decoding="async"><img class="preview-leaf preview-choco" src="./dg-previa-chocotone.webp" width="609" height="870" alt="Página da receita de chocotone com sorvete" decoding="async"><img class="preview-leaf preview-main" src="./dg-previa-morango.webp" width="561" height="800" alt="Página da receita de morango cravejado" fetchpriority="high" decoding="async"></a>
+<a class="showcase" href="#conteudo" aria-label="Ver o que vem no e-book"><span class="preview-leaf preview-cover"><span class="bound-book"><img src="./dg-previa-capa.webp" width="477" height="680" alt="Capa do e-book 15 Receitas Especial de Natal" decoding="async"></span></span><span class="preview-leaf preview-choco"><span class="bound-book"><img src="./dg-previa-chocotone.webp" width="609" height="870" alt="Página da receita de chocotone com sorvete" decoding="async"></span></span><span class="preview-leaf preview-main"><span class="bound-book"><img src="./dg-previa-morango.webp" width="561" height="800" alt="Página da receita de morango cravejado" fetchpriority="high" decoding="async"></span></span></a>
 <div class="act-shell"><a href="https://pay.kiwify.com.br/XiLXOlK?split=1" class="cta" data-checkout-button="hero" data-open hidden><span id="hero-cta">Quero minha ceia pronta</span><small>Acesso imediato no celular</small></a></div><p class="hero-pricing" data-open hidden>De <s>R$ 37,00</s> por apenas <strong>R$ 19,90</strong> à vista</p><p class="ended" data-ended hidden>A oferta de Natal de R$ 19,90 encerrou.</p><noscript><p class="ended">Ativa o JavaScript pra conferir se a oferta ainda está disponível.</p></noscript></div></header>
 <main>
 <section class="steps pad center"><div class="box"><h2 class="title" id="steps-title">Teu próximo Natal em 3 passos</h2><p class="intro" id="steps-intro">Do que tu vai fazer até a hora de servir ou vender.</p><ol class="step-list">
@@ -44,8 +74,8 @@ fbq('track','PageView');
 <section class="friction pad center"><div class="box"><h2 class="title" id="friction-title">Quer vender no Natal, mas trava por onde começar?</h2><p class="intro">Não precisa inventar um cardápio do zero.</p><ul class="questions" id="questions">
 <li><b>×</b> Não sei quais doces oferecer primeiro.</li><li><b>×</b> Tenho medo de comprar ingredientes demais.</li><li><b>×</b> Não sei quanto cobrar por porção.</li><li><b>×</b> Não quero me perder nos pedidos.</li><li><b>×</b> Preciso de receitas que dê pra seguir sem complicação.</li></ul><p class="relief" id="relief">O pacote junta receitas, precificação e organização num só lugar.</p></div></section>
 <section id="conteudo" class="contents center"><div class="box"><span class="label">Passo 1 · Conhece o pacote</span><h2 class="title">Vê o que vem nos 7 materiais</h2><div class="tags"><span><b>5 e-books</b>de receitas</span><span><b>Guia</b>de vendas</span><span><b>Planilha</b>de precificação</span></div>
-<a class="media media-a" href="./dg-previa-morango.webp" target="_blank" rel="noopener" aria-label="Ampliar a página de morango cravejado"><img src="./dg-formato-receitas.webp" width="1120" height="882" alt="Páginas reais das receitas de morango cravejado e chocotone com sorvete" loading="lazy" decoding="async"></a>
-<div class="media media-b"><img src="./vitrine-sumario-atualizado.webp" width="453" height="640" alt="Sumário do e-book principal, com 15 receitas" loading="lazy" decoding="async"><div><h3 class="title">Uma receita de cada vez</h3><p>Ingredientes, rendimento e passo a passo. Do salgado à sobremesa.</p></div></div>
+<a class="media media-a" href="./dg-previa-morango.webp" target="_blank" rel="noopener" aria-label="Ampliar a página de morango cravejado"><span class="bound-book"><img src="./dg-previa-morango.webp" width="561" height="800" alt="Página da receita de morango cravejado" loading="lazy" decoding="async"></span><span class="bound-book"><img src="./dg-previa-chocotone.webp" width="609" height="870" alt="Página da receita de chocotone com sorvete" loading="lazy" decoding="async"></span></a>
+<div class="media media-b"><span class="bound-book"><img src="./vitrine-sumario-atualizado.webp" width="453" height="640" alt="Sumário do e-book principal, com 15 receitas" loading="lazy" decoding="async"></span><div><h3 class="title">Uma receita de cada vez</h3><p>Ingredientes, rendimento e passo a passo. Do salgado à sobremesa.</p></div></div>
 <div class="media media-c"><div><h3 class="title">Bônus: cardápio digital</h3><p>Delivery, retirada e aulas pra montar teu cardápio e organizar os primeiros pedidos.</p></div><div class="media-phone" aria-label="Prévia do cardápio digital"><img src="./lp-cardapio-capa.6f66f0f573.webp" width="540" height="270" alt="" loading="lazy"><span>Doces de Natal</span><span>Morango cravejado</span><span>Chocotone com sorvete</span></div></div>
 <p class="content-foot">Os cinco livros: 15 Receitas, Morango Cravejado, Sobremesas, Ceia para Dois e Chocotone.</p>
 <details class="details-proof"><summary>A Dgustar usa essas ideias na prática</summary><p>Avaliações da loja Dgustar, não do e-book.</p><img src="./dgustar-avaliacao-01.webp" width="375" height="93" alt="Avaliação de cinco estrelas sobre a loja Dgustar" loading="lazy"><img src="./dgustar-avaliacao-02.webp" width="374" height="79" alt="Avaliação sobre o ambiente e a comida da loja Dgustar" loading="lazy"><img src="./dgustar-avaliacao-03.webp" width="374" height="81" alt="Avaliação sobre atendimento e produtos da loja Dgustar" loading="lazy"></details>
@@ -80,4 +110,15 @@ set('top-days',days?days+(days===1?' dia':' dias'):(left>0?'algumas horas':'0 di
 addEventListener('scroll',sticky,{passive:true});addEventListener('resize',sticky);addEventListener('pageshow',()=>{nav=false;render();sticky()});render();if(live){const t=setInterval(()=>{render();if(!live)clearInterval(t)},1000);}
 document.querySelectorAll('[data-checkout-button]').forEach(link=>link.addEventListener('click',e=>{if(e.defaultPrevented||e.button>0)return;const plain=!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey;if(plain&&nav){e.preventDefault();return}if(Date.now()>=deadline){e.preventDefault();render();return}if(typeof window.fbq!=='function')return;try{window.fbq('trackCustom','CheckoutButtonClick',{button_position:link.dataset.checkoutButton,landing_variant:k,purchase_intent:ceia?'ceia':k==='geral'?'geral':'vendas',landing_version:version,content_name:'Natal que Vende - Dgustar'});if(plain){e.preventDefault();nav=true;setTimeout(()=>location.assign(link.href),150)}}catch{}}));
 })();
-</script></body></html>
+</script><script>
+if ('IntersectionObserver' in window && matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+ const bindings = new IntersectionObserver(entries => {
+   entries.filter(entry => entry.isIntersecting).forEach(entry => {
+     entry.target.classList.add('bound-enter');
+     bindings.unobserve(entry.target);
+   });
+ }, {threshold: .2});
+ document.querySelectorAll('#conteudo .media-a,#conteudo .media-b').forEach(preview => bindings.observe(preview));
+}
+</script>
+</body></html>
