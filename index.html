@@ -61,6 +61,46 @@ main .contents .details-proof{margin-top:12px;padding-block:9px}.content-foot{pa
 }
 @media(max-width:360px){.media-a{padding-block:24px}.media-b,.media-c{padding-inline:5%}}
 
+.bonus-figure{margin:0 auto;width:min(100%,410px)}
+.bonus-figure figcaption{font-size:.875rem;text-align:center;color:#573f39;margin:10px 0 0}
+.menu-phone{background:#fff;border:7px solid #351321;border-radius:29px;overflow:hidden;box-shadow:0 18px 35px #42112824;text-align:left}
+.menu-cover{display:grid;grid-template-columns:1.1fr .9fr;background:#ae305a;color:#fff;min-height:105px;align-items:center}
+.menu-cover>span{font:bold clamp(1.15rem,3vw,1.68rem)/1.02 Georgia,serif;padding:11px 5px 24px 14px}
+.menu-cover img{width:100%;height:107px;object-fit:cover;object-position:center}
+.menu-logo{position:relative;margin:-29px 0 0 12px;width:64px;height:64px;border:2px solid #fff;padding:5px;background:#fff6f8;border-radius:50%;object-fit:contain;box-shadow:0 3px 9px #6021332b}
+.menu-body{padding:8px 11px 14px}
+.menu-modes{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px;margin:0 0 9px;font-size:.8125rem;font-weight:750;align-items:center;color:#4b2b34}
+.menu-modes span:first-child{background:#ffe6bf;color:#69420d;padding:3px 6px;border-radius:5px}
+.menu-search{border:1px solid #d389a0;border-radius:5px;padding:5px 8px;display:flex;align-items:center;gap:6px;font-size:.8125rem;color:#624b55}
+.menu-search svg{color:#a42b53;flex:none}
+.menu-cats{display:flex;flex-wrap:wrap;gap:4px;margin:8px 0 10px;font-size:.75rem;font-weight:750}
+.menu-cats span{background:#f7dde6;color:#632137;padding:3px 6px;border-radius:6px}
+.menu-cats span:last-child,.menu-section{background:#a52954;color:#fff}
+.menu-section{font:750 1rem/1.25 system-ui,sans-serif;border-radius:5px;padding:6px;text-align:center}
+.menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:9px 0 0;padding:0;list-style:none}
+.menu-grid li{min-width:0;font-size:.875rem;line-height:1.2}
+.menu-grid img{width:100%;height:auto;aspect-ratio:1.37;object-fit:cover;border-radius:7px;margin-bottom:5px}
+.menu-grid small{display:block;font-size:.75rem;color:#67515a;margin:3px 0 0}
+.bonus-figure{width:min(100%,300px)}
+.menu-phone{border-width:6px;border-radius:29px}
+.menu-cover{position:relative;display:block;min-height:0;height:128px;background:#45111f;isolation:isolate}
+.menu-cover>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 48%}
+.menu-cover::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#340c19 0%,#340c19f0 25%,#340c1970 55%,transparent 87%);pointer-events:none}
+.menu-cover-title{position:relative;z-index:1;color:white;padding:21px 14px;text-shadow:0 2px 9px #32101b}
+.menu-cover-title span{display:block;color:#ffdaad;font-size:.69rem;font-weight:800;letter-spacing:.12em;margin-bottom:5px}
+.menu-cover-title strong{font:700 1.85rem/.94 Georgia,serif;letter-spacing:-.035em}
+.menu-logo{z-index:1;margin-top:-22px;width:51px;height:51px}
+.menu-grid img{aspect-ratio:1.5}
+.menu-grid strong{display:block}
+.bonus-figure{width:min(100%,286px)}
+.contents .bonus-menu-vitrine{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;padding:clamp(30px,6vw,48px) 6%}
+.bonus-menu-vitrine .bonus-figure{width:min(100%,270px);margin:0 auto}
+.bonus-menu-vitrine .bonus-figure figcaption{color:#e3f1e7;margin-top:10px}
+.bonus-menu-vitrine .menu-phone{color:#281922}
+.contents .bonus-menu-vitrine .menu-modes{margin-top:0}
+.contents .bonus-menu-vitrine .menu-cats{margin-top:8px}
+@media(max-width:560px){.contents .bonus-menu-vitrine{grid-template-columns:1fr;gap:18px}.bonus-menu-vitrine>div>p{max-width:32ch;margin-inline:auto}}
+
 </style></head><body>
 <div class="top" data-open hidden>🎄 Mais <strong id="top-days"></strong> pra garantir a oferta da Dgustar</div>
 <header class="poster" id="inicio"><div class="box"><p class="serif eyebrow">Especial de Natal da Dgustar</p><h1><span id="hero-title">Natal que Vende</span><span>Compre 1, leve 7</span></h1><p class="strap" id="hero-promise">Receitas pra montar teu cardápio<br>e abrir encomendas</p><p class="serif" id="hero-lead">Escolhe o que vai vender, calcula quanto cobrar<br>e organiza teus primeiros pedidos.</p>
@@ -76,7 +116,25 @@ main .contents .details-proof{margin-top:12px;padding-block:9px}.content-foot{pa
 <section id="conteudo" class="contents center"><div class="box"><span class="label">Passo 1 · Conhece o pacote</span><h2 class="title">Vê o que vem nos 7 materiais</h2><div class="tags"><span><b>5 e-books</b>de receitas</span><span><b>Guia</b>de vendas</span><span><b>Planilha</b>de precificação</span></div>
 <a class="media media-a" href="./dg-previa-morango.webp" target="_blank" rel="noopener" aria-label="Ampliar a página de morango cravejado"><span class="bound-book"><img src="./dg-previa-morango.webp" width="561" height="800" alt="Página da receita de morango cravejado" loading="lazy" decoding="async"></span><span class="bound-book"><img src="./dg-previa-chocotone.webp" width="609" height="870" alt="Página da receita de chocotone com sorvete" loading="lazy" decoding="async"></span></a>
 <div class="media media-b"><span class="bound-book"><img src="./vitrine-sumario-atualizado.webp" width="453" height="640" alt="Sumário do e-book principal, com 15 receitas" loading="lazy" decoding="async"></span><div><h3 class="title">Uma receita de cada vez</h3><p>Ingredientes, rendimento e passo a passo. Do salgado à sobremesa.</p></div></div>
-<div class="media media-c"><div><h3 class="title">Bônus: cardápio digital</h3><p>Delivery, retirada e aulas pra montar teu cardápio e organizar os primeiros pedidos.</p></div><div class="media-phone" aria-label="Prévia do cardápio digital"><img src="./lp-cardapio-capa.6f66f0f573.webp" width="540" height="270" alt="" loading="lazy"><span>Doces de Natal</span><span>Morango cravejado</span><span>Chocotone com sorvete</span></div></div>
+<div class="media media-c bonus-menu-vitrine" id="bonus"><div><h3 class="title">Bônus: cardápio digital</h3><p>Delivery, retirada e aulas pra montar teu cardápio e organizar os primeiros pedidos.</p></div><figure class="bonus-figure">
+   <div class="menu-phone" aria-label="Exemplo de cardápio digital da Dgustar">
+    <div class="menu-cover"><img src="./lp-cardapio-capa.6f66f0f573.webp" alt="" width="540" height="270" loading="lazy" decoding="async"><div class="menu-cover-title"><span>ESPECIAL DA CASA</span><strong>Doces<br>de Natal</strong></div></div>
+    <img class="menu-logo" src="./lp-marca.fdc69e6e37.webp" alt="Dgustar" width="82" height="82" loading="lazy" decoding="async">
+    <div class="menu-body">
+     <p class="menu-modes"><span>Agendar pedido</span><span>Delivery · Retirada</span></p>
+     <div class="menu-search" aria-hidden="true"><svg width="17" height="17" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><circle cx="10" cy="10" r="6"></circle><path d="m15 15 5 5"></path></svg> Digite para buscar um item</div>
+     <p class="menu-cats" aria-hidden="true"><span>Topo</span> <span>Bolos e tortas</span> <span>Doces e bombons</span></p>
+     <h3 class="menu-section">Doces e bombons</h3>
+     <ul class="menu-grid">
+      <li><img src="./lp-cardapio-morango.14e0f16bac.webp" alt="" width="300" height="240" loading="lazy" decoding="async"><strong>Morango Cravejado</strong><small>Por unidade</small></li>
+      <li><img src="./lp-cardapio-chocotone.f66b5a370d.webp" alt="" width="300" height="240" loading="lazy" decoding="async"><strong>Chocotone com Sorvete</strong><small>Sob encomenda</small></li>
+      <li><img src="./lp-cardapio-brownie.56e6cd2208.webp" alt="" width="300" height="240" loading="lazy" decoding="async"><strong>Pavetone de Chocolate</strong><small>Na travessa</small></li>
+      <li><img src="./lp-cardapio-biscoito.506cb89cba.webp" alt="" width="300" height="240" loading="lazy" decoding="async"><strong>Biscoitos Natalinos</strong><small>Em saquinhos</small></li>
+     </ul>
+    </div>
+   </div>
+   <figcaption>Cardápio digital</figcaption>
+  </figure></div>
 <p class="content-foot">Os cinco livros: 15 Receitas, Morango Cravejado, Sobremesas, Ceia para Dois e Chocotone.</p>
 <details class="details-proof"><summary>A Dgustar usa essas ideias na prática</summary><p>Avaliações da loja Dgustar, não do e-book.</p><img src="./dgustar-avaliacao-01.webp" width="375" height="93" alt="Avaliação de cinco estrelas sobre a loja Dgustar" loading="lazy"><img src="./dgustar-avaliacao-02.webp" width="374" height="79" alt="Avaliação sobre o ambiente e a comida da loja Dgustar" loading="lazy"><img src="./dgustar-avaliacao-03.webp" width="374" height="81" alt="Avaliação sobre atendimento e produtos da loja Dgustar" loading="lazy"></details>
 </div></section>
